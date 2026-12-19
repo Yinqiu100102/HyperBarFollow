@@ -1,0 +1,13 @@
+version: 3.0.3
+apkFileName: HyperBarFollow-v4.0.4-noReparent.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 31
+  targetSdkVersion: 35
+versionInfo:
+  versionCode: 40701
+  versionName: 4.7.1
+resourcesInfo:
+  packageId: 127

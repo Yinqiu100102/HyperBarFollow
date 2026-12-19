@@ -1,0 +1,27 @@
+# 构建产物
+build/
+apk/build/
+dist/*.idsig
+
+# 签名密钥（绝不要提交）
+keystore/
+*.pfx
+*.jks
+*.keystore
+.env
+
+# 本机 Android SDK 路径
+local.properties
+
+# 本机临时工具/二进制依赖
+tools/bin/
+
+# 编辑器/系统
+.vs/
+.idea/
+*.user
+Thumbs.db
+.DS_Store
+
+# 运行日志
+*.log

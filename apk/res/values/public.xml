@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="color" name="accent" id="0x7f010000" />
+    <public type="color" name="accent_2" id="0x7f010001" />
+    <public type="color" name="bg_0" id="0x7f010002" />
+    <public type="color" name="bg_1" id="0x7f010003" />
+    <public type="color" name="bg_2" id="0x7f010004" />
+    <public type="color" name="icon_background" id="0x7f010005" />
+    <public type="color" name="text_primary" id="0x7f010006" />
+    <public type="color" name="text_secondary" id="0x7f010007" />
+    <public type="mipmap" name="ic_launcher" id="0x7f020000" />
+    <public type="mipmap" name="ic_launcher_foreground" id="0x7f020001" />
+    <public type="mipmap" name="ic_launcher_round" id="0x7f020002" />
+    <public type="string" name="app_name" id="0x7f030000" />
+    <public type="style" name="AppTheme" id="0x7f040000" />
+</resources>
