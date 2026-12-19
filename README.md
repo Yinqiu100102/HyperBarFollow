@@ -9,6 +9,11 @@
 >
 > 源码结构与实现分析见 [ANALYSIS.md](ANALYSIS.md)。
 
+## 下载安装
+
+- [下载安装包 HyperBarFollow-v4.7.1.apk](https://github.com/Yinqiu100102/HyperBarFollow/releases/download/v4.7.1/HyperBarFollow-v4.7.1.apk)
+- [查看 v4.7.1 Release](https://github.com/Yinqiu100102/HyperBarFollow/releases/tag/v4.7.1)
+
 ## 它做什么
 
 系统在应用打开/切换/返回时不会有「状态栏跟着窗口走」的动画。这个模块在 `system_server` 里 hook
