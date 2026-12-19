@@ -1,5 +1,7 @@
 # HyperBarFollow v4.7.1 源码分析
 
+> **原作者：酷安 @l77333**。本仓库由 GitHub [@Yinqiu100102](https://github.com/Yinqiu100102) 协助上传。
+>
 > 分析对象：`HyperBarFollow-v4.7.1-source.zip`
 > 分析方式：静态阅读源码、文档和构建脚本，并核对 APK 内 dex 大小与元数据。
 > 未在 HyperOS 4 真机上运行，也未重新编译；涉及系统私有 API 的行为以源码注释和文档中的真机记录为准。

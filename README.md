@@ -1,5 +1,8 @@
 # HyperBarFollow v4.7.1
 
+> **原作者：酷安 @l77333**。本仓库由 GitHub [@Yinqiu100102](https://github.com/Yinqiu100102) 协助整理和上传，
+> 仅用于源码分享；项目版权归原作者所有。
+>
 > 在 **HyperOS 4（Android 17）** 上让系统**真实状态栏**、手势小白条跟随应用过渡动画的 **LSPosed 模块**，
 > 附带一个 MiuiX 风格的控制台界面（classic Android View 自绘，无 Compose）。
 > 当前源码对应装机版本 **v4.7.1（versionCode 40701）**。
