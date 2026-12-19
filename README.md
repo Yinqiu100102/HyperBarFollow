@@ -128,6 +128,10 @@ pwsh -File tools\build.ps1 -Version 4.7.1 `
 - 「原生澎湃 3 双状态栏跟随」为实验功能：依赖 SystemUI 侧自建 `StatusBar1` 窗口，未在全部机型验证；
 - 界面只用原生 View 自绘，未做横屏/平板适配。
 
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源，版权归原作者 l77333 所有。
+
 ## 致谢
 
 - **HyperStatus**（<https://github.com/Yinqiu100102/HyperStatus>）—— 「原生澎湃 3 双状态栏跟随」与
